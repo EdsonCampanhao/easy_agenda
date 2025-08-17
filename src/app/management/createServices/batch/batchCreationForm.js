@@ -6,7 +6,7 @@ import {
     ArrowLeft,
     CalendarDays
 } from 'lucide-react';
-export default function BatchCreationForm({id}) {
+export default function BatchCreationForm({ id, typesOfServices }) {
     return (
         <div className="bg-white rounded-xl shadow-sm border border-sky-100 p-6">
             <div className="flex items-center mb-4">
@@ -85,25 +85,13 @@ export default function BatchCreationForm({id}) {
                         required
                     >
                         <option value="">Selecione o tipo</option>
-                        {/* {serviceTypes.map(type => (
-                            <option >{}</option>
-                        ))} */}
+                        {typesOfServices.typesOfServices.map(type => (
+                            <option key={type.id} value={type.name}>{type.name}R$:{type.price}</option>
+                        ))}
                     </select>
                 </div>
 
-                <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                        Profissional
-                    </label>
-                    <select
-                        className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500 focus:border-transparent bg-gray-50"
-                    >
-                        <option value="">Selecione o profissional (opcional)</option>
-                        {/* {providers.map(provider => (
-                            <option>{}</option>
-                        ))} */}
-                    </select>
-                </div>
+
 
                 <div className="bg-sky-50 border border-sky-200 rounded-xl p-4">
                     <div className="flex items-start">
