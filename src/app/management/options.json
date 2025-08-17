@@ -1,0 +1,44 @@
+[
+    {
+        "route": "/management/createTypeOfService",
+        "id": "cadastrarServico",
+        "title": "Cadastrar tipo de Serviço",
+        "icon": "Plus",
+        "description": "Adicione novos tipos de serviços"
+    },
+    {
+        "route": "/management/createServices",
+        "id": "cadastrar",
+        "title": "Cadastrar Serviço",
+        "icon": "Plus",
+        "description": "Adicione novos serviços"
+    },
+    {
+        "route": "",
+        "id": "editar",
+        "title": "Editar Serviços",
+        "icon": "Edit3",
+        "description": "Modifique serviços existentes"
+    },
+    {
+        "route": "",
+        "id": "agendar",
+        "title": "Agendar Serviço",
+        "icon": "Calendar",
+        "description": "Marque novos agendamentos"
+    },
+    {
+        "route": "",
+        "id": "ganhos",
+        "title": "Visualizar Ganhos",
+        "icon": "DollarSign",
+        "description": "Acompanhe sua receita"
+    },
+    {
+        "route": "",
+        "id": "clientela",
+        "title": "Visualizar Clientela",
+        "icon": "Users",
+        "description": "Gerencie seus clientes"
+    }
+]
